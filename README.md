@@ -49,6 +49,10 @@ The same conversions are available over HTTP: [examples/curl.sh](examples/curl.s
 - "Read the numbers in this bar chart screenshot into a spreadsheet."
 - "How many LayerUndo credits do I have left?"
 
+## Related
+
+[image-to-pptx-bench](https://github.com/itsyujay/image-to-pptx-bench) (a public benchmark of image-to-PPTX converters, LayerUndo included) and [awesome-image-to-pptx](https://github.com/itsyujay/awesome-image-to-pptx) (a list of tools in this space).
+
 ## License
 
 The examples and documentation in this repository are released under the [MIT License](LICENSE). The LayerUndo service itself is not open source.
