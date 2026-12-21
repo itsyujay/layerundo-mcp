@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.layerundo/layerundo",
+  "title": "LayerUndo",
+  "description": "Slide images and image-only PDFs to editable PowerPoint with native text, shapes, tables and charts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://layerundo.com/docs/api",
+  "icons": [
+    {
+      "src": "https://layerundo.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://layerundo.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://layerundo.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Bearer API key from https://layerundo.com/app/account, e.g. \"Bearer lu_live_…\". Without it the server asks for OAuth sign-in.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

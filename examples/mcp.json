@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "layerundo": {
+      "type": "http",
+      "url": "https://layerundo.com/mcp",
+      "headers": { "Authorization": "Bearer lu_live_…" }
+    }
+  }
+}
